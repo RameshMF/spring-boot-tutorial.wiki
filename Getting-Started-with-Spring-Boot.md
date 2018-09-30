@@ -1,3 +1,5 @@
+In this article, we will discuss what is Spring Boot, what are its goals, key features, create a simple Spring boot application, spring boot advantages etc.
+
 ## What is Spring Boot?
 Spring Boot is an opinionated framework that helps developers build Spring-based applications quickly and easily. The main goal of Spring Boot is to quickly create Spring-based applications without requiring developers to write the same boilerplate configuration again and again.
 
@@ -71,3 +73,4 @@ diagram here
 
 You can also deploy Spring Boot applications to any Servlet 3.1+ compatible container.
 
+## Developing your First Spring Boot Application
