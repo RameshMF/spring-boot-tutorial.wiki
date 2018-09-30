@@ -157,7 +157,7 @@ The id field is a unique identifier for the greeting, and content is the textual
 To model the greeting representation, you create a resource representation class. Provide a plain old java object with fields, constructors, and accessors for the id and content data:
 
 
-```
+```java
 package net.javaguides.springboot.Springboothelloworldapplication;
 
 public class Greeting {
