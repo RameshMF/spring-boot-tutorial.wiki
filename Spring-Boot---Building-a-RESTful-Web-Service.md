@@ -1,6 +1,6 @@
 In this article, we will learn how to develop a simple “Hello World!” web application that highlights some of Spring Boot’s key features. We use Maven to build this project since most IDEs support it.
 
-Spring Boot 2.0.5.RELEASE requires Java 8 or 9 and Spring Framework 5.0.9.RELEASE or above. Spring Boot 2.0.5 RELEASE requires Maven 3.2+ so before we begin, open a terminal and run the following commands to ensure that you have valid versions of Java and Maven installed:
+Spring Boot 2.0.5.RELEASE requires Java 8 or 9, Spring Framework 5.0.9.RELEASE or above and Maven 3.2+ so before we begin, open a terminal and run the following commands to ensure that you have valid versions of Java and Maven installed:
 
 To Check Java Version
 ```
@@ -125,7 +125,7 @@ The Spring Boot Maven plugin provides many convenient features:
 * It searches for the public static void main() method to flag as a runnable class.
 
 * It provides a built-in dependency resolver that sets the version number to match Spring Boot dependencies. You can override any version you wish, but it will default to Boot’s chosen set of versions.
-## spring-boot-starter-parent
+### spring-boot-starter-parent
 All Spring Boot projects typically use spring-boot-starter-parent as the parent in pom.xml.
 ```xml
     <parent>
