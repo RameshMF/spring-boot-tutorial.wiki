@@ -2,7 +2,7 @@ In this quick article, Spring provides annotation support for both task scheduli
 
 Let's explore task scheduling and asynchronous annotations from the org.springframework.scheduling.annotation package.
 
-## 5. Spring Scheduling Annotations
+## Spring Scheduling Annotations
 1. @Scheduled
 1. @EnableScheduling
 1. @Async
