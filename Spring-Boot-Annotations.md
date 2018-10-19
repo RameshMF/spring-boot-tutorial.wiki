@@ -3,7 +3,7 @@ In this quick article, we’ll explore the annotations from the org.springframew
 As we know that Spring Boot is a brand new framework from the team at Pivotal, designed to simplify the bootstrapping and development of a new Spring application. The framework takes an opinionated approach to configuration, freeing developers from the need to define a boilerplate configuration. It provides defaults for code and annotation configuration to quick start new Spring projects within no time.
 
 Spring boot provides many annotations to autoconfiguration from the org.springframework.boot.autoconfigure and org.springframework.boot.autoconfigure.condition packages. Let's list all the annotations from these packages.
-
+## Spring Boot Annotations
 1. @SpringBootApplication
 1. @EnableAutoConfiguration
 1. @ConditionalOnClass and @ConditionalOnMissingClass
@@ -66,7 +66,7 @@ class OracleAutoconfiguration {
     //...
 }
 ```
-### 4. @ConditionalOnBean and @ConditionalOnMissingBean
+## 4. @ConditionalOnBean and @ConditionalOnMissingBean
 The @ConditionalOnBean and @ConditionalOnMissingBean annotations let a bean be included based on the presence or absence of specific beans. 
 
 @ConditionalOnBean annotation example:
@@ -78,7 +78,7 @@ LocalContainerEntityManagerFactoryBean entityManagerFactory() {
     // ...
 }
 ```
-### @ConditionalOnMissingBean annotation example:
+@ConditionalOnMissingBean annotation example:
 When placed on a @Bean method, the target type defaults to the return type of the method, as shown in the following example:
 ```java
 @Configuration
