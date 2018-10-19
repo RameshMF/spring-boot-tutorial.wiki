@@ -35,10 +35,10 @@ public class Application {
 }
 ```
 Read more about @SpringBootApplication annotation on http://www.javaguides.net/2018/09/spring-boot-springbootapplication-annotation-with-example.html
-### 2. @EnableAutoConfiguration
+## 2. @EnableAutoConfiguration
 @EnableAutoConfiguration annotation tells Spring Boot to “guess” how you want to configure Spring, based on the jar dependencies that you have added. Since spring-boot-starter-web dependency added to classpath leads to configure Tomcat and Spring MVC, the auto-configuration assumes that you are developing a web application and sets up Spring accordingly.
 
-## @EnableAutoConfiguration Annotation Example
+@EnableAutoConfiguration annotation example:
 Let's add @EnableAutoConfiguration annotation to Application class or Main class to enable an auto-configuration feature.
 ```java
 import org.springframework.boot.SpringApplication;
