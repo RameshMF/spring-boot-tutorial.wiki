@@ -2,8 +2,52 @@ In this article, we will discuss how to use Swagger 2 for a Spring Boot 2 RESTfu
 
 As we know that Spring Boot makes developing RESTful services ridiculously easy — and using Swagger makes documenting your RESTful services easy.
 
-In this article, we will create Spring boot 2 JPA CRUD RESTFul APIs and MySQL as a database and we will discuss how do we automate the generation of Swagger Documentation from RESTful Web Services? how do we add custom information to Swagger Documentation generated from RESTful Web Services and how to use Swagger-UI?
+In this article, we will create Spring boot 2 JPA CRUD RESTFul APIs and MySQL as a database and we will integrate swagger 2 for REST APIs documentation.
 
+In order to generate the Swagger documentation, swagger-core offers a set of annotations to declare and manipulate the output. In this tutorial, we will use below set of swagger-core annotations to build a RESTFul API documentation.
+
+## Quick overview of Swagger-core annotations 
+
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#api">@Api</a></td>
+<td>Marks a class as a Swagger resource.</td>
+</tr>
+<tr>
+<td><a href="#apimodel">@ApiModel</a></td>
+<td>Provides additional information about Swagger models.</td>
+</tr>
+<tr>
+<td><a href="#apimodelproperty">@ApiModelProperty</a></td>
+<td>Adds and manipulates data of a model property.</td>
+</tr>
+<tr>
+<td><a href="#apioperation">@ApiOperation</a></td>
+<td>Describes an operation or typically a HTTP method against a specific path.</td>
+</tr>
+<tr>
+<td><a href="#apiparam">@ApiParam</a></td>
+<td>Adds additional meta-data for operation parameters.</td>
+</tr>
+<tr>
+<td><a href="#apiresponses-apiresponse">@ApiResponse</a></td>
+<td>Describes a possible response of an operation.</td>
+</tr>
+<tr>
+<td><a href="#apiresponses-apiresponse">@ApiResponses</a></td>
+<td>A wrapper to allow a list of multiple ApiResponse objects.</td>
+</tr>
+</tbody>
+</table>
+
+You can find more detailed about swagger annotations on https://github.com/swagger-api/swagger-core/wiki/annotations
 ## Table of Contents
 1. Tools and Technologies Used
 1. Creating and Importing a Project
@@ -388,7 +432,7 @@ public class GlobalExceptionHandler {
 }
 ```
 ## Configuring Swagger 2 in the Application
-Let's create a Docket bean in a Spring Boot configuration to configure Swagger 2 for the application.A Springfox Docket instance provides the primary API configuration with sensible defaults and convenience methods for configuration. Let's customizing Swagger by providing information about our API in the Swagger2Config class like this.
+Springfox provides @EnableSwagger2 annotation which indicates that Swagger support should be enabled. This should be applied to a Spring java config and should have an accompanying '@Configuration' annotation. Let's create a Docket bean in a Spring Boot configuration to configure Swagger 2 for the application. A Springfox Docket instance provides the primary API configuration with sensible defaults and convenience methods for configuration. Let's customizing Swagger by providing information about our API in the Swagger2Config class like this.
 ```java
 package net.guides.springboot2.springboot2swagger2.config;
 
