@@ -4,19 +4,19 @@ We will annotate a method of a bean with @Async will make it execute in a separa
 
 If you have been already working on Spring or Spring Boot Application and you have a requirement to use an Asynchronous mechanism, then these below three quick steps will help to set up.
 
-### 1. Enable Async Support
+### Step 1: Enable Async Support
 Let’s start by enabling asynchronous processing with Java configuration – by simply adding the @EnableAsync to a configuration class:
 
 diagram here
 
 The @EnableAsync annotation switches on Spring’s ability to run @Async methods in a background thread pool.
 
-### 2. Add @Async Annotation to a Method
+### Step 2: Add @Async Annotation to a Method
 Make sure that the method we are annotating needs to be public so that it can be proxied. And self-invocation doesn’t work because it bypasses the proxy and calls the underlying method directly.
 
 Let's look at below diagram
 
-### 3. Executor (Customize of default)
+### Step 3: Executor (Customize of default)
 This class also customizes the used Executor. In our case, we want to limit the number of concurrent threads to 2 and limit the size of the queue to 500. There are many more things you can tune. By default, a SimpleAsyncTaskExecutor is used.
 
 diagram here
