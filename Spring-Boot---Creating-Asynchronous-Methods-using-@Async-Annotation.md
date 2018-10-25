@@ -263,6 +263,7 @@ java -jar target/springboot-async-example.jar
 - From your IDE, run the SpringbootAsyncApplication.main() method as a standalone Java class.
 
 ## Output
+When we run the application, we will see the following output:
 
 ## Reference
 * https://spring.io/guides/gs/async-method/
