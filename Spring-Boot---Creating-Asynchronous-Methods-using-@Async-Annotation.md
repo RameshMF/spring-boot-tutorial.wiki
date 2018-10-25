@@ -35,7 +35,7 @@ We’ll build a lookup service that queries GitHub user information and retrieve
 * Maven - 3.2+
 * IDE - Eclipse or Spring Tool Suite (STS)
 
-## Create Spring boot Project
+## Create and Import Spring Boot Project
 There are many ways to create a Spring Boot application. The simplest way is to use Spring Initializr at http://start.spring.io/, which is an online Spring Boot application generator.
 
 Look at the above diagram, we have specified following details:
