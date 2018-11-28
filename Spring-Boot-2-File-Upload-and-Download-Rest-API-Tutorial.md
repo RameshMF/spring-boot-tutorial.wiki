@@ -4,14 +4,25 @@ We’ll first build the REST APIs for uploading and downloading files, and then 
 
 Let’s get started.
 
-## Tools and Technologies Used
+## Table of Contents
+1. Tools and Technologies Used
+1. Create and Import Spring Boot Project
+1. Project Directory Structure
+1. The pom.xml File
+1. Configuring Server and File Storage Properties
+1. Automatically binding properties to a POJO class
+1. Writing APIs for File Upload and Download
+1. Service for Storing Files in the FileSystem and retrieving them
+1. Custom Exception Classes
+1. Running the Application and Testing the APIs via Postman
+## 1. Tools and Technologies Used
 * Spring Boot - 2.1.0.RELEASE
 * JDK - 1.8 or later
 * Spring Framework - 5.1.2 RELEASE
 * Maven - 3.2+
 * IDE - Eclipse or Spring Tool Suite (STS)
 
-## Create and Import Spring Boot Project
+## 2. Create and Import Spring Boot Project
 There are many ways to create a Spring Boot application. The simplest way is to use Spring Initializr at http://start.spring.io/, which is an online Spring Boot application generator.
 
 Let'specify following details:
@@ -29,12 +40,12 @@ Let'specify following details:
 Once, all the details are entered, click on Generate Project button will generate a spring boot project then download it.
 That’s it! You may now unzip the downloaded application archive and import it into your favorite IDE.
 
-## Project Directory Structure
+## 3. Project Directory Structure
 Below, the diagram shows a project structure for reference:
 
 diagram here
 
-## The pom.xml File
+## 4. The pom.xml File
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project
@@ -86,7 +97,7 @@ diagram here
     </build>
 </project>
 ```
-## Configuring Server and File Storage Properties
+## 5. Configuring Server and File Storage Properties
 Let’s configure our Spring Boot application to enable Multipart file uploads, and define the maximum file size that can be uploaded. We’ll also configure the directory into which all the uploaded files will be stored.
 
 Open src/main/resources/application.properties file, and add the following properties to it -
@@ -106,7 +117,7 @@ file.upload-dir=./uploads
 
 server.port=8081
 ```
-## Automatically binding properties to a POJO class - FileStorageProperties.java
+## 6. Automatically binding properties to a POJO class
 Spring Boot has an awesome feature called @ConfigurationProperties using which you can automatically bind the properties defined in the application.properties file to a POJO class.
 
 Let’s define a POJO class called FileStorageProperties inside com.example.filedemo.property package to bind all the file storage properties -
@@ -130,7 +141,7 @@ public class FileStorageProperties {
     }
 }
 ```
-## Writing APIs for File Upload and Download
+## 7. Writing APIs for File Upload and Download
 ### File Upload Rest API
 Let’s now write the REST APIs for uploading single as well as multiple files. Create a new controller class called FileUploadController inside net.javaguides.springboot.fileuploaddownload.controller package and add following code to it -
 ```java
@@ -253,7 +264,7 @@ public class Response {
 	// Getters and Setters (Omitted for brevity)
 }
 ```
-## Service for Storing Files in the FileSystem and retrieving them
+## 8. Service for Storing Files in the FileSystem and retrieving them
 Let’s now write the service for storing files in the file system and retrieving them. Create a new class called FileStorageService.java inside net.javaguides.springboot.fileuploaddownload.service with the following contents -
 ```java
 package net.javaguides.springboot.fileuploaddownload.service;
@@ -328,7 +339,7 @@ public class FileStorageService {
     }
 }
 ```
-## Custom Exception Classes
+## 9. Custom Exception Classes
 The FileStorageService class throws some exceptions in case of unexpected situations. Following are the definitions of those exception classes (All the exception classes go inside the package net.javaguides.springboot.fileuploaddownload.exception).
 ### FileNotFoundException
 ```java
@@ -370,7 +381,7 @@ public class FileStorageException extends RuntimeException {
 ```
 Note that, we’ve annotated the above exception class with @ResponseStatus(HttpStatus.NOT_FOUND). This ensures that Spring boot responds with a 404 Not Found status when this exception is thrown.
 
-## Running the Application and Testing the APIs via Postman
+## 10. Running the Application and Testing the APIs via Postman
 We’re done developing our backend APIs. Let’s run the application and test the APIs via Postman. Type the following command from the root directory of the project to run the application -
 ```
 mvn spring-boot:run
