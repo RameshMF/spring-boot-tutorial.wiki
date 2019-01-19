@@ -1,4 +1,5 @@
 In this quick article, we will discuss the importance of SpringBootServletInitializer class in Spring boot.
+This SpringBootServletInitializer class belongs https://docs.spring.io/spring-boot/docs/current/api/org/springframework/boot/web/servlet/support/package-summary.html package
 
 ## SpringBootServletInitializer Class
 SpringBootServletInitializer class is an extension of WebApplicationInitializer which runs a SpringApplication from a traditional WAR archive deployed on a web container. This class binds Servlet, Filter and ServletContextInitializer beans from the application context to the server.
@@ -46,3 +47,6 @@ If we want to package it as a JAR file, then we’ll need to add the same logic 
 Note that a WebApplicationInitializer interface(SpringBootServletInitializer implementation) is only needed if you are building a war file and deploying it. If you prefer to run an embedded web server then you won't need this at all.
 
 Let's develop complete step by step Spring Boot 2 Web application, generate a WAR file and deploy on external Tomcat server at http://www.javaguides.net/2018/09/spring-boot-deploy-war-file-to-external-tomcat.html
+
+## Reference
+https://docs.spring.io/spring-boot/docs/current/api/org/springframework/boot/web/servlet/support/package-summary.html
