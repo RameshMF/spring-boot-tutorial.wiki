@@ -17,10 +17,10 @@ The typical use of in-memory database while client demo or UAT testing or quick 
 
 ### Some advantages of in-memory databases
 
-## Zero-project setup or infrastructure
-## Zero Configuration
-## Zero Maintainance
-## Easy to use for Learning, POCs and Unit Tests
+* Zero-project setup or infrastructure
+* Zero Configuration
+* Zero Maintainance
+* Easy to use for Learning, POCs and Unit Tests
 
 Let's discuss how to configure Spring boot with H2, HSQL, and Derby databases.
 
@@ -44,6 +44,20 @@ Spring Boot has very good integration for H2. It's very easy to use H2 database 
 </dependencies>
 ```
 Notice that you need not provide any connection URLs. You need only include a build dependency on the embedded database that you want to use.
+
+### Using H2’s Web Console
+The H2 database provides a browser-based console that Spring Boot can auto-configure for you. The console is auto-configured when the following conditions are met:
+
+* You are developing a servlet-based web application.
+* com.h2database:h2 is on the classpath.
+* You are using Spring Boot’s developer tools.
+
+Note : If you are not using Spring Boot’s developer tools but would still like to make use of H2’s console, you can configure the spring.h2.console.enabled property with a value of true.
+
+Note : The H2 console is only intended for use during development, so you should take care to ensure that spring.h2.console.enabled is not set to true in production.
+
+#### Changing the H2 Console’s Path
+By default, the console is available at /h2-console. You can customize the console’s path by using the spring.h2.console.path property.
 
 Check out sample example at https://dzone.com/articles/spring-data-jpa-with-an-embedded-database-and-spring-boot
 
